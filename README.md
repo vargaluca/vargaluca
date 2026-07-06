@@ -1,4 +1,4 @@
-# 🧬 Hi, I'm <INSERT SCIENCE-STAR NAME> 👨‍🔬👩‍🔬
+# 🧬 Hi, I'm Luca 👩‍🔬
 
 > "Turning biological chaos into structured data."
 
@@ -6,7 +6,7 @@
 
 ## 🚀 About Me
 
-- 🧫 Bioinformatics | Microbiome | Metabolic Pathways
+- 🧫 Bioinformatics | Genetics/genomics | Cancer research
 - ⚙️ HPC & workflow development
 - 🧠 Interested in multi-omics + AI
 - 🇭🇺 Based in Szeged
