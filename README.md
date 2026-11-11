@@ -9,7 +9,7 @@
 - 🧫 Bioinformatics | Genetics/genomics | Cancer research
 - ⚙️ HPC & workflow development
 - 🧠 Interested in multi-omics + AI
-- 🇭🇺 Based in Szeged
+- 🇭🇺 Based in Budapest
 
 ---
 
