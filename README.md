@@ -1,25 +1,24 @@
-# 🧬 Hi, I'm Luca 👩‍🔬
+# 🧬 Hi, I'm Luca 
 
-> "Turning biological chaos into structured data."
+> "No project a bioinformatician can't turn into sleepless nights."
 
 ---
 
 ## 🚀 About Me
 
 - 🧫 Bioinformatics | Genetics/genomics | Cancer research
-- ⚙️ HPC & workflow development
-- 🧠 Interested in multi-omics + AI
+- ⚙️ Working with large-scale genomics datasets
+- 🧠 Constantly looking for new challenges in data analysis/coding
 - 🇭🇺 Based in Budapest
 
 ---
 
 ## 🛰️ Social Media
 
-- 🔗 [LinkedIn](https://linkedin.com/in/YOURNAME)
-- 🧪 [ResearchGate](https://www.researchgate.net/profile/YOURNAME)
-- 🧬 [ORCID](https://orcid.org/XXXX-XXXX-XXXX-XXXX)
-- 🏢 [Lab/Company](https://www.hcemm.eu/teams/your-team)
-- 📺 [YouTube](https://youtube.com/YOURCHANNEL)
+- 🔗 [LinkedIn](https://www.linkedin.com/in/luca-varga-biol)
+- 🧪 [ResearchGate](https://www.researchgate.net/profile/Luca-Varga-2)
+- 🧬 [ORCID](https://orcid.org/0000-0002-6211-8245)
+
 
 ---
 
@@ -33,7 +32,7 @@
 
 ---
 
-## 🧪 Featured Projects
+## 🧪 Main projects
 
 - 📈 [Establishment of HCEMM](https://cordis.europa.eu/project/id/739593)
 - 📜 [The First 6 Research Groups of HCEMM](https://u-szeged.hu/news-and-events/2019/the-first-6-research?objectParentFolderId=48967)
