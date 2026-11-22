@@ -23,11 +23,11 @@
 
 ## 📚 Selected Publications
 
-- 🧾 *Resistance mechanisms and clonal dynamics in mantle cell lymphoma treated with sequential BTKi and venetoclax therapy*
-  https://doi.org/10.1002/path.6434
+- 🧾 *Resistance mechanisms and clonal dynamics in mantle cell lymphoma treated with sequential BTKi and venetoclax therapy*\
+  DOI: doi.org/10.1002/path.6434
 
-- 🧾 *Profiling of Copy Number Alterations Using Low-Coverage Whole-Genome Sequencing Informs Differential Diagnosis and Prognosis in Primary Cutaneous Follicle Center Lymphoma*
-  10.1016/j.modpat.2024.100465
+- 🧾 *Profiling of Copy Number Alterations Using Low-Coverage Whole-Genome Sequencing Informs Differential Diagnosis and Prognosis in Primary Cutaneous Follicle Center Lymphoma*\
+DOI: 10.1016/j.modpat.2024.100465
 
 
 ---
