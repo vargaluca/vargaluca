@@ -40,8 +40,9 @@ DOI: 10.1016/j.modpat.2024.100465
 
 ## 🧑‍🔬 Research Interests
 
-- Genetics/genomics, multi-omics
+- Molecular cancer research (genomics/multi-omics)
 - Liquid biopsy/cfDNA profiling
+- Fragmentomics
 - Biological mechanisms behind interesting data
 
 ---
