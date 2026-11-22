@@ -19,31 +19,30 @@
 - 🧪 [ResearchGate](https://www.researchgate.net/profile/Luca-Varga-2)
 - 🧬 [ORCID](https://orcid.org/0000-0002-6211-8245)
 
-
 ---
 
 ## 📚 Selected Publications
 
-- 🧾 *Initial sequencing and analysis of the human genome*
-  https://doi.org/10.1038/35057062
+- 🧾 *Resistance mechanisms and clonal dynamics in mantle cell lymphoma treated with sequential BTKi and venetoclax therapy*
+  https://doi.org/10.1002/path.6434
 
-- 🧾 *Basic local alignment search tool*
-  https://doi.org/10.1016/S0022-2836(05)80360-2
+- 🧾 *Profiling of Copy Number Alterations Using Low-Coverage Whole-Genome Sequencing Informs Differential Diagnosis and Prognosis in Primary Cutaneous Follicle Center Lymphoma*
+  10.1016/j.modpat.2024.100465
+
 
 ---
 
 ## 🧪 Main projects
 
-- 📈 [Establishment of HCEMM](https://cordis.europa.eu/project/id/739593)
-- 📜 [The First 6 Research Groups of HCEMM](https://u-szeged.hu/news-and-events/2019/the-first-6-research?objectParentFolderId=48967)
-- 📊 [SurvSig](https://epigen.hcemm.eu/)
-- 🐶 [The Puli supercomputer](https://puli.hcemm.eu/)
+
 
 ---
 
 ## 🧑‍🔬 Research Interests
 
-![cats!](https://media3.giphy.com/media/hO58ejrIKFIkw/giphy.gif)
+- Genetics/genomics, multi-omics
+- Liquid biopsy/cfDNA profiling
+- Biological mechanisms behind interesting data
 
 ---
 
