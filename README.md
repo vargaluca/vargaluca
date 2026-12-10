@@ -45,8 +45,4 @@ DOI: https://doi.org/10.1556/2068.2023.00178
 - Fragmentomics
 - Biological mechanisms behind interesting data
 
----
 
-## </> Coding Activity
-
-[![My GitHub stats](https://github-stats-extended.vercel.app/api?username=vargaluca)](https://github.com/stats-organization/github-stats-extended)
