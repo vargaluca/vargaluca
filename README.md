@@ -1,6 +1,6 @@
 # 🧬 Hello, I'm Luca 
 
-> "No project a bioinformatician can't turn into sleepless nights."
+> Turning A, T, G and C into biological insight
 
 ---
 
