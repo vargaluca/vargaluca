@@ -1,4 +1,4 @@
-# 🧬 Hi, I'm Luca 
+# 🧬 Hello, I'm Luca 
 
 > "No project a bioinformatician can't turn into sleepless nights."
 
@@ -33,8 +33,8 @@ DOI: 10.1016/j.modpat.2024.100465
 ---
 
 ## 🧪 Main projects
-
-
+- *Hungarian Diffuse Large B-cell Lymphoma Profiling Project (HU-LyGen)*\
+DOI: https://doi.org/10.1556/2068.2023.00178
 
 ---
 
